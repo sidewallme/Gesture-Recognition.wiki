@@ -16,10 +16,12 @@ send signal(REACH_MIN) //squating is over
 GOTO step 4  
 
 Step 4  
-`while ( max_height - max(head,leftHand,rightHand) >= threshold){`  
-  `send msg(max_height);`  
-`}`  
+```C
+while ( max_height - max(head,leftHand,rightHand) >= threshold){  
+  send msg(max_height);  
+}  
 send signal(REACH_MAX) //jumping is over  
+```
 
 Step 5  
 Receive signal to end processing  
