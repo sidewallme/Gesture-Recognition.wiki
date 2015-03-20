@@ -1,6 +1,6 @@
 Welcome to the Gesture-Recognition wiki!
 
-# Gesture-Recognition
+# Spring Compressing  
 
 ![](https://github.com/sidewallme/Gesture-Recognition/blob/master/images/kinect.png)
 **Step 1**  
