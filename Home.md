@@ -9,9 +9,9 @@ Step 2
 Start update min/max  
 
 Step 3  
-while (head.y - min_height >= threshold){  
-  send msg(min_height);  
-}  
+    while (head.y - min_height >= threshold){  
+        send msg(min_height);  
+    }  
 send signal(REACH_MIN) //squating is over  
 GOTO step 4  
 
