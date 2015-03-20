@@ -21,7 +21,7 @@ GOTO step 4
 ```
 
 **Step 4**  
-https://github.com/sidewallme/Gesture-Recognition/blob/master/images/jumping.png
+![](https://github.com/sidewallme/Gesture-Recognition/blob/master/images/jumping.png)
 If the maximum height of (head,leftHand,rightHand) is smaller than the maximum height minus threshold, then we can conclude that the user already reached the maximum point and start to back to ground.  
 ```C
 while ( max_height - max(head,leftHand,rightHand) >= threshold){  
